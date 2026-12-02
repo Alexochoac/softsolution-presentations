@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "lastUpdated": "2026-12-01T07:00:02.012Z",
+  "lastUpdated": "2026-12-02T07:00:01.610Z",
   "hubspot": {
     "propertyName": "inspection_system__multiple_checkbox_",
     "productMap": {
@@ -58,7 +58,8 @@
     "use_electronics": "USE Electronics",
     "oem_others": "Others",
     "all": "All Team",
-    "oem_partners": "OEM Partners"
+    "oem_partners": "OEM Partners",
+    "unassigned": "Owner unassigned"
   },
   "products": {
     "linescanner": {
@@ -654,6 +655,20 @@
           0,
           0,
           0
+        ],
+        "unassigned": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
         ]
       }
     },
@@ -966,7 +981,7 @@
           0,
           0,
           1,
-          2,
+          1,
           0,
           1,
           0
@@ -1064,10 +1079,10 @@
           1,
           0,
           3,
-          3,
+          2,
           6,
           3,
-          0
+          1
         ],
         "oem_partners": [
           0,
@@ -1250,6 +1265,20 @@
           0,
           0,
           0
+        ],
+        "unassigned": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
         ]
       }
     },
@@ -1834,6 +1863,20 @@
           0
         ],
         "oem_others": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "unassigned": [
           0,
           0,
           0,
@@ -2442,6 +2485,20 @@
           0,
           0,
           0
+        ],
+        "unassigned": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
         ]
       }
     },
@@ -3026,6 +3083,20 @@
           0
         ],
         "oem_others": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "unassigned": [
           0,
           0,
           0,
